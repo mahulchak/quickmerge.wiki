@@ -24,9 +24,9 @@ In this case, it is expected that you will run _quickmerge_ only once. E.g.
 
 4. Run _quickmerge_ and obtain N50.
 
-5. Does your merged assembly from 2 or merged assembly from 4 give you the best result for total genome size and N50?
+5. Does either of your merged assemblies (from 2 or 4) give you the best N50 and the correct genome size?
 
 6. If not, choose the merge assembly that is more contiguous and lets call it assembly3.
 
-7. Lets say that size of assembly1 (or assembly2) is more correct. Now run _quickmerge_ with assembly1 (or assembly2) as the query and assembly3 as the reference. If you are not using the wrapper python script, you should rename the contigs in assembly 3 before running _quickmerge_.Simply do`sed -i 's/^/N_/g' assembly3.fasta `before running _quickmerge_.
+7. Lets say that size of assembly1 (or assembly2) is more correct. Now run _quickmerge_ with assembly1 (or assembly2) as the query and assembly3 as the reference. If you are not using the wrapper python script, you should rename the contigs in assembly 3 before running _quickmerge_.Simply do`sed -i 's/^>/>N_/g' assembly3.fasta `before running _quickmerge_.
 8. Now your merged assembly has the best N50 and the desired genome size.
