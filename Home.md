@@ -2,7 +2,7 @@
 
 _Quickmerge_ aims to improve the contiguity of an assembly without sacrificing accuracy. To ensure proper usage, certain features of _quickmerge_ should be kept in mind. If you are using quickmerge for the first time or have used it before, but still wondering if you did everything right, this guide will help you.
 
-## Which of my assemblies should I use choose as query and reference? 
+## Which of my assemblies should I use as query and reference? 
 There is no golden rule for this. _Quickmerge_ was developed with the idea that every genome is different and that you know best about the genome you are assembling. All you have to do is to keep in mind that _quickmerge_ joins contigs in one assembly (query assembly) using the contigs from the reference assembly. So the merged assembly receives the total sequences from the query assembly, and the reference assembly provides only the sequences that bridge gaps in the query assembly. As a result, **the merged assembly size would be more like the query genome size**. If you believe that assembly size 1 is truer representation of the actual genome size, then you may use that assembly as the query.
  
 ## USAGE 1: One round of quickmerge
