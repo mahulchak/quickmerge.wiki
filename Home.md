@@ -1,2 +1,32 @@
 # How to use Quickmerge: A guide
-Quickmerge aims to improve the contiguity of an assembly without sacrificing accuracy. To ensure proper usage, certain features of quickmerge needs to be explained. If you are using quickmerge for the first time or have used it before, but still wondering if you did everything right, this guide will help you.
+
+_Quickmerge_ aims to improve the contiguity of an assembly without sacrificing accuracy. To ensure proper usage, certain features of _quickmerge_ should be kept in mind. If you are using quickmerge for the first time or have used it before, but still wondering if you did everything right, this guide will help you.
+
+## Which of my assemblies should I use choose as query and reference? 
+There is no golden rule for this. _Quickmerge_ was developed with the idea that every genome is different and that you know best about the genome you are assembling. All you have to do is to keep in mind that _quickmerge_ joins contigs in one assembly (query assembly) using the contigs from the reference assembly. So the merged assembly receives the total sequences from the query assembly, and the reference assembly provides only the sequences that bridge gaps in the query assembly. As a result, **the merged assembly size would be more like the query genome size**. If you believe that assembly size 1 is truer representation of the actual genome size, then you may use that assembly as the query.
+ 
+## USAGE 1: One round of quickmerge
+In this case, it is expected that you will run _quickmerge_ only once. E.g.
+
+1. Choose your query and reference assembly. 
+
+2. Choose all the parameters. 
+
+3. Run _quickmerge_.
+
+## USAGE 2: One round merged assembly does not have both best N50 and correct assembly size
+
+1. Choose assembly1 as query and assembly2 as reference.
+
+2. Run quickmerge and obtain N50.
+
+3. Set assembly2 as query and assembly1 as query.
+
+4. Run _quickmerge_ and obtain N50.
+
+5. Does your merged assembly from 2 or merged assembly from 4 give you the best result for total genome size and N50?
+
+6. If not, choose the merge assembly that is more contiguous and lets call it assembly3.
+
+7. Lets say that size of assembly1 (or assembly2) is more correct. Now run _quickmerge_ with assembly1 (or assembly2) as the query and assembly3 as the reference. If you are not using the wrapper python script, you should rename the contigs in assembly 3 before running _quickmerge_.Simply do`sed -i 's/^/N_/g' assembly3.fasta `before running _quickmerge_.
+8. Now your merged assembly has the best N50 and the desired genome size.
