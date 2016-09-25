@@ -18,7 +18,7 @@ In this case, it is expected that you will run _quickmerge_ only once. E.g.
 
 1. Choose assembly1 as query and assembly2 as reference.
 
-2. Run quickmerge and obtain N50.
+2. Run _quickmerge_ and obtain N50.
 
 3. Set assembly2 as query and assembly1 as query.
 
