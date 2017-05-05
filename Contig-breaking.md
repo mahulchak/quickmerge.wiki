@@ -2,7 +2,7 @@
 
 Why should you break a nicely assembled contiguous stretch of sequence and why is this included in _quickmerge_ wiki? If you read our NAR paper that describes _quickmerge_, you must have noticed that the merged assembly sometimes inherits assembly errors from the component assemblies. These situations, counter-intuitively,can reduce the N50 of your merged assembly (they almost never artificially inflate the N50 of the merged assembly). 
 
-So if you can identify where such discordance between the two assemblies are located, you can break such contigs at the points where the discordance begins. Ideally, I would like to include this functionality in _quickmerge_ so that you won't have to do it manually. Unfortunately, under my current workload situation I will need more than 24 hours a day to work on it. In the meantime, I wrote a quick contig breaker program, which one could use to break a contig.
+So if you can identify where such discordance between the two assemblies are located, you can break such contigs at the points where the discordance begins. Then you can use my contig breaker program to break the contig at the mis-assembly junction.
 
 ## What you need for contig breaking?
 
